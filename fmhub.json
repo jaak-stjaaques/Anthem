@@ -6,7 +6,7 @@
   ],
   "play": "https://joakimeriksson.github.io/fm1-emu/",
   "cheat": "https://github.com/jaak-stjaaques/Anthem/blob/main/docs/OPERATOR-MANUAL.md",
-  "image": "docs/screenshots/home.png",
+  "image": "docs/fmhub-card.png",
   "color": "#FF5C48",
   "sounds": "presets"
 }
