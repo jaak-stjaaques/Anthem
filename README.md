@@ -51,8 +51,8 @@ wrote). **OCT+** and they go forward again.
 
 [Read the operator manual](docs/OPERATOR-MANUAL.md) · [Credits and licenses](LICENSING.md) · [Changelog](CHANGELOG.md)
 
-**Version 0.1.7** builds as `anthem.fwsc` (a tagged release: `anthem-0.1.7.fwsc`). The host tests pass. It has **not yet
-been installed on a physical FM‑1**.
+**Version 0.1.8** builds as `anthem.fwsc` (a tagged release: `anthem-0.1.8.fwsc`). The host tests pass, and it runs on
+real FM‑1s. Its device ID is **FM-1_264907** (until 0.1.7 it shared PLUMB's, FM-1_582961).
 
 ## Build
 

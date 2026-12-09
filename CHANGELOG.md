@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.8 – 2026-12-08
+
+- **ANTHEM has its own device ID: FM-1_264907.** Until 0.1.7 it carried PLUMB's (FM-1_582961), so apps that tell
+  firmwares apart by their ID (fm1buddy, the Firmware Hub's listings) saw the two as one. Nothing else changes: the
+  sound, the pages and the saved settings are as in 0.1.7, and it installs over 0.1.7 as before.
+
 ## 0.1.7 – 2026-11-26
 
 A safety pass before the first install on an FM-1.
